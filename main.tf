@@ -2,7 +2,7 @@
 # Creates a Lambda REQUEST authorizer and grants API Gateway permission to invoke it.
 
 module "authorizer" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-authorizer-aws.git?ref=36f0d7ab61657ea34898b9dfd6f16b4840e2f604"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigateway-authorizer-aws.git?ref=v1.1.0"
 
   context                          = module.this.context
   rest_api_id                      = var.rest_api_id
@@ -13,7 +13,7 @@ module "authorizer" {
 }
 
 module "permission" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-permission-aws.git?ref=f9cb20f9bfbff65fbc58b9f7eacafc418375aef0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-permission-aws.git?ref=v1.1.0"
 
   context       = module.this.context
   attributes    = ["authorizer"]
