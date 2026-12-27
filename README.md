@@ -18,13 +18,13 @@ Terraform molecule (PlatformStackPulse) that provisions an **API Gateway REQUEST
 - Configurable **identity source** (defaults to `method.request.header.Authorization`).
 - Configurable **result-cache TTL** (defaults to 300s; set to `0` to disable caching).
 - Consistent naming, tagging, and `enabled` toggling via the shared [tf-label](https://github.com/PlatformStackPulse/tf-label) context.
-- Composed from pinned atom modules (`tf-atom-apigateway-authorizer-aws`, `tf-atom-lambda-permission-aws`) at fixed SHAs.
+- Composed from pinned atom modules (`tf-atom-apigateway-authorizer-aws`, `tf-atom-lambda-permission-aws`) at release tags.
 
 ## Usage
 
 ```hcl
 module "authorizer" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-lambda-authorizer-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-lambda-authorizer-aws.git?ref=v1.0.1"
 
   # tf-label context
   namespace = "eg"
@@ -59,8 +59,8 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_authorizer"></a> [authorizer](#module\_authorizer) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-authorizer-aws.git | 36f0d7ab61657ea34898b9dfd6f16b4840e2f604 |
-| <a name="module_permission"></a> [permission](#module\_permission) | git::https://github.com/PlatformStackPulse/tf-atom-lambda-permission-aws.git | f9cb20f9bfbff65fbc58b9f7eacafc418375aef0 |
+| <a name="module_authorizer"></a> [authorizer](#module\_authorizer) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-authorizer-aws.git | v1.1.0 |
+| <a name="module_permission"></a> [permission](#module\_permission) | git::https://github.com/PlatformStackPulse/tf-atom-lambda-permission-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
